@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="calc.css">
+   <script>
+
+    //buttons
+function pressbtn(numbervalue){
+  document.getElementById('int').value+=numbervalue;
+
+} 
+///operator
+function operator(opr){
+  document.getElementById('int').value+=opr;
+}
+//ac
+function update(){
+document.getElementById('int').value="";
+}
+//clear
+function clears(){
+ let input= document.getElementById('int');
+ input.value=input.value.slice(0,-1);
+}
+//
+function calc(){
+  let input= document.getElementById('int').value;
+input=input.replace(/x/g,'*');
+try{
+let result=Function("return " + input)();
+document.getElementById('int').value=result;
+}catch(err){
+  document.getElementById('int').value="error";
+}
+}
+  </script>
+  
+  
+
+</head>
+<body>
+
+
+  
+  <div id="one">
+    <input id="int"/>
+    <button id="ac" onclick="update()">AC</button><button class="clr" onclick="clears()">clr</button>
+    <button>+/-</button> <button id="div" onclick="operator('/')">/</button>
+    
+    <button onclick="pressbtn('7')">7</button> <button onclick="pressbtn('8')">8</button>
+    <button onclick="pressbtn('9')">9</button> <button id="mul" onclick="operator('x')">x</button>
+    <button onclick="pressbtn('4')">4</button> <button onclick="pressbtn('5')">5</button>
+    <button onclick="pressbtn('6')">6</button> <button id="sub" onclick="operator('-')">-</button>
+    <button  onclick="pressbtn('1')">1</button> <button onclick="pressbtn('2')">2</button>
+    <button onclick="pressbtn('3')">3</button> <button id="add" onclick="operator('+')">+</button>
+    <button id="per" onclick="operator('%')">%</button> <button onclick="pressbtn('0')">0</button>
+<button onclick="pressbtn('.')">.</button> 
+<button id="equal" onclick="calc()">=</button>  
+</div>
+</body>

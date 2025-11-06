@@ -1,0 +1,71 @@
+.header{
+background-color:violet;
+height: 570px;
+width:100%;
+margin-top: 0;
+box-sizing: border-box;
+}
+img{
+    height: 300px;
+    width: 300px;
+    margin-left: 35%;
+    margin-top: 20px;
+}
+p{
+    color:black;
+    font-size: larger;
+    text-align: center;
+    font-weight: 200;
+    font-style: oblique;
+}
+
+h1{
+      text-align: center;
+      color: black;
+font-size: xx-large;
+      font-weight: 500;
+
+    }
+    #one{
+
+border-radius: 20px;
+background-color: black;
+margin:10px;
+margin-left: 25%;
+outline: 2px solid black;
+ width: 380px;
+height: 550px;
+box-shadow: 0 0 15px rgba(0,0,0,0.3);
+padding: 5px;
+    }
+
+#int{
+    height:100px;
+    margin:15px;
+    width: 90%;
+    font-weight: 500;
+    font-size: xx-large;
+}
+  
+button{
+    margin:20px;
+    height: 45px;
+    width:45px;
+    background-color: aqua;
+    box-shadow:5px 5px gray;
+    justify-content: space-around;
+    font-weight: 500;
+    font-size: large;
+    
+}
+#ac{
+    background-color: red;
+}
+#add,#sub,#mul,#div{
+    background-color: yellow}
+#equal,#per{
+    background-color: orangered;
+}
+.clr{
+    background-color:pink;
+}
